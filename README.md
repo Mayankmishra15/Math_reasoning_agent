@@ -1,2 +1,6 @@
-# Math_reasoning_agent
-Built a Math Reasoning Agent using the ReAct (Reason + Act) framework that solves math problems step-by-step by combining LLM-based reasoning with Python-based tool execution. The system supports interactive user input and generates structured outputs including thought, action, observation, and final answer.
+Math Reasoning Agent (ReAct AI)
+
+• Built an LLM-powered agent using the ReAct (Reason + Act) framework for solving math problems step-by-step  
+• Integrated Python-based tool execution for dynamic calculations  
+• Designed an interactive system supporting real-time user input  
+• Used HuggingFace Transformers and PyTorch for model inference
